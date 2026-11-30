@@ -1,8 +1,8 @@
 {
-  "version": "2.3.1",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/Maxofmax20/demos-gold-updates/releases/download/v2.3.1-recovery/DEMOSVAULT-v2.3.1-recovery-arm64.apk",
-  "sha256": "9c90b7df620865fba1722ee281aa65e1ba613082ef52ace97a0758f38bf4eba1",
-  "notes": "Crash recovery for v2.3.0: restores the previously working Android build packaging. Signed with the existing owner key. Install directly over your current app; DO NOT uninstall or clear storage. Android versionCode 12. This recovery is a test release pending device confirmation.",
-  "channel": "test"
+  "version": "2.7.4",
+  "versionCode": 37,
+  "apkUrl": "https://github.com/Maxofmax20/demos-gold-updates/releases/download/v2.7.4/DEMOSVAULT-v2.7.4-arm64.apk",
+  "sha256": "b5be9cdbbf7bf522893ba8ea734a396d5e65be321105401a7daca4e424c848b8",
+  "notes": "eDahab gold prices fixed: eDahab redesigned its website, and the app now reads its new price table again. 195 Flutter tests passed. Signed with the existing owner certificate. Install over the existing app; DO NOT uninstall or clear app data.",
+  "channel": "stable"
 }
